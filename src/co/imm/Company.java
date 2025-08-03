@@ -23,5 +23,7 @@ public static void main(String[] args) {
 	System.out.println(System.identityHashCode(s3));
 	s3=s2.append(s3);
 	System.out.println(s3);
+	
+
 }
 }
